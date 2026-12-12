@@ -30,13 +30,58 @@ window.SITE = window.SITE || {};
 
 SITE.certifications = [
   {
+    slug: "be10x-ai-in-healthcare",
+    title: "Introduction to AI in Healthcare",
+    program: "AI Career Accelerator Program",
+    issuer: "be10x",
+    platform: null,
+    type: "Certificate of Mastery",
+    date: "2026-12-07",
+    latest: true,
+    image: null,
+    description: [
+      "Completed the AI in Healthcare module within the AI Career Accelerator Program, covering where AI is used across healthcare and how no-code tools can support clinical and operational work."
+    ],
+    skillsLabel: "Core Expertise Gained",
+    skills: [
+      "AI Applications in Healthcare",
+      "Machine Learning, Computer Vision & NLP (concepts)",
+      "AI-powered Diagnostics & Clinical Automation",
+      "No-code AI Healthcare Solutions"
+    ],
+    credentialUrl: null,
+    topics: ["ai", "business", "ethics"]
+  },
+  {
+    slug: "be10x-project-management-with-ai",
+    title: "Project Management with AI",
+    program: "AI Career Accelerator Program",
+    issuer: "be10x",
+    platform: null,
+    type: "Certificate of Mastery",
+    date: "2026-11-19",
+    latest: false,
+    image: null,
+    description: [
+      "Completed the Project Management with AI module within the AI Career Accelerator Program, focused on running Agile projects with AI support."
+    ],
+    skillsLabel: "Core Expertise Gained",
+    skills: [
+      "AI-enabled Project Management & Agile Execution",
+      "Scrum, Kanban & Jira-based Workflow Management",
+      "MCP Integration, Automation & AI Decision Support"
+    ],
+    credentialUrl: null,
+    topics: ["ai", "business", "tools"]
+  },
+  {
     slug: "google-ai-professional-certificate",
     title: "Google AI Professional Certificate",
     issuer: "Google",
     platform: null,
     type: "Professional Certificate",
     date: "2026-10-02",
-    latest: true,
+    latest: false,
     description: [
       "Completed a comprehensive AI-focused professional certificate covering practical applications of Artificial Intelligence and Generative AI."
     ],

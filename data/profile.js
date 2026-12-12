@@ -59,7 +59,7 @@ SITE.profile = {
     ],
     /* Left empty so the About section stays AI-only. Previous entries, if you want them back:
        { title: "Science-trained", text: "B.Sc. Microbiology. Evidence, methods and caveats come before headlines." },
-       { title: "Multilingual", text: "English, Hindi, Marathi, Gujarati, Tamil, Telugu and Kannada. AI work that reaches beyond English-only audiences." },
+       { title: "Multilingual", text: "English, Hindi, Marathi and Gujarati, with beginner Telugu and Kannada. AI work that reaches beyond English-only audiences." },
        { title: "Designer's eye", text: "Graphic and visual design background, so work is built to be read and understood." } */
     differentiators: [],
     card: {

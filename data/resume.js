@@ -21,42 +21,59 @@ SITE.resume = {
     "github": "github.com/Salil360-cyber",
     "portfolio": "salil360-cyber.github.io"
   },
-  "summary": "AI Generalist who applies Generative AI, prompt engineering and AI tools to research, analytics, automation and content workflows. Certified through the Google AI Professional Certificate and the be10x AI Generalist program, with applied GenAI workflow automation practice from the Vista Equity Partners AI in Action job simulation. Builds and tests AI-assisted applications, from SBMA AI, a published AI data analysis command center, to a no-code Python data analysis tool, and evaluates AI output for accuracy, reliability and responsible use.",
+  "summary": "AI Generalist who builds and tests AI-assisted business applications and checks their numbers before trusting them. Certified through the Google AI Professional Certificate and the be10x AI Career Accelerator Program (AI Generalist, Project Management with AI, AI in Healthcare). Built SBMA AI, a published AI data analysis command center, and AirOps Intelligence, a live airline operations dashboard where code calculates every KPI and Gemini only explains them. Pursuing a weekend MBA in Data Science & Business Analytics.",
   "skills": [
-    { "label": "AI & Generative AI", "items": ["Artificial Intelligence", "Generative AI", "Prompt Engineering", "AI Research", "Responsible AI"] },
-    { "label": "AI Applications", "items": ["AI Workflow Automation", "AI Agents", "AI App Building", "AI-powered Research", "AI Content Creation", "AI-assisted Data Analysis"] },
-    { "label": "AI Tools", "items": ["ChatGPT", "Claude", "Gemini", "Perplexity", "NotebookLM", "Google AI Studio", "Microsoft Copilot"] },
-    { "label": "Data & Analytics", "items": ["Python (Pandas, Matplotlib)", "Data Visualization", "Data Reconciliation", "Insight Summarization"] },
-    { "label": "Web & Deployment (AI-assisted)", "items": ["HTML", "CSS", "JavaScript", "Node.js", "Express", "PostgreSQL", "GitHub"] },
-    { "label": "Research & Thinking", "items": ["Information Research", "AI Tool Evaluation", "AI Output Verification", "Critical Thinking", "Problem Solving"] }
+    { "label": "AI & Generative AI", "items": ["Generative AI", "Prompt Engineering", "AI Output Verification", "Workflow Automation (Make, n8n)"] },
+    { "label": "AI Tools", "items": ["ChatGPT", "Claude", "Gemini", "Google AI Studio", "NotebookLM", "Microsoft Copilot", "Perplexity"] },
+    { "label": "Data & Analytics", "items": ["Excel (VBA, PivotTables, AI-assisted formulas)", "SQL (PostgreSQL)", "Power BI", "Tableau", "Python (Pandas)"] },
+    { "label": "Web & Deployment (AI-assisted)", "items": ["React", "TypeScript", "Node.js / Express", "HTML", "CSS", "JavaScript", "GitHub"] },
+    { "label": "Ways of Working", "items": ["Agile / Scrum basics", "Requirements & user stories", "Process mapping", "Documentation", "Stakeholder communication", "Time management"] }
   ],
-  "experience": [],
-  "projects": [
+  "experience": [
     {
-      "name": "AI-Powered Corporate Data Analyzer",
-      "context": "Python desktop application",
-      "date": "",
+      "title": "BPS Trainee (Corporate Training)",
+      "company": "Tata Consultancy Services (TCS)",
+      "location": "",
+      "dates": "Dec 2025 – Jan 2026 (6 weeks)",
       "bullets": [
-        "Developed a desktop data analysis app in Python (Pandas, Tkinter, Matplotlib) through prompt engineering and AI-assisted coding.",
-        "Enabled non-technical users to analyze data and create charts without code, with Excel, CSV and PNG export; packaged as a standalone executable."
+        "Cleared the TCS Initial Learning Program (ILP) and was selected for a US investment bank's wealth management account (BFSI), a client-facing role with most of the day on client calls."
       ]
-    },
+    }
+  ],
+  "projects": [
     {
       "name": "SBMA AI — AI-Powered Business Intelligence Command Center",
       "context": "Published AI application",
       "date": "2026",
       "bullets": [
-        "Built and published an AI data analysis command center (React, TypeScript, Express, Gemini API) where a deterministic engine computes every metric and Gemini only interprets pre-calculated results.",
-        "Delivered data intake, profiling, quality scoring, a plain-language query planner, AI Analyst, charts and reports; 11/11 automated diagnostics pass, including an 8,000-row benchmark."
+        "Built and published an AI data analysis command center (React, TypeScript, Express, Gemini API) where a deterministic engine computes every metric and Gemini only interprets pre-calculated results, so the AI cannot invent numbers.",
+        "Delivered data intake, quality scoring, a plain-language query planner, AI Analyst, charts and reports; 11/11 automated diagnostics pass, including an 8,000-row benchmark."
       ]
     },
     {
-      "name": "The AI Desk — AI Generalist Portfolio",
-      "context": "Personal portfolio site",
+      "name": "AirOps Intelligence — Airline Operations Analytics Dashboard",
+      "context": "Live demo, Google AI Studio",
       "date": "2026",
       "bullets": [
-        "Designed and built a responsive, data-driven portfolio in HTML, CSS and JavaScript with Claude, featuring topic filtering, global search and dark/light themes.",
-        "Built a scripted on-site assistant that answers questions from site data, with an integration point for a future LLM API."
+        "Built an airline operations dashboard in Google AI Studio (on-time, delay and route KPIs, AI Copilot, ROI ideas) on 300 synthetic flights: 75.3% on time, two delay reasons behind about two-thirds of delays.",
+        "Had the AI-built code audited before publishing: found delay-reason shares adding up to 111% and mismatched KPI bases, fixed both, and added 34 automated checks."
+      ]
+    },
+    {
+      "name": "FinPilot AI — AI-Assisted Financial Operations Platform",
+      "context": "Portfolio prototype",
+      "date": "2026",
+      "bullets": [
+        "Designed and built a 12-module finance app (invoice OCR, ledger, bank reconciliation, forecasting, reporting) over 12 phases with AI-assisted development; calculations are deterministic and AI commentary is optional.",
+        "Added review-and-approve steps so extracted invoices and bank rows never post silently; 285 in-app checks pass when re-run from the source code."
+      ]
+    },
+    {
+      "name": "FirstFlight — AI Boarding Assistant for First-Time Flyers",
+      "context": "In progress, BA + AI case study",
+      "date": "2026",
+      "bullets": [
+        "Turned my airline survey finding (first-time flyers 24.0% vs 50.6% satisfied) into an AI assistant design: process maps, user stories, prompt library, 54-question AI tool benchmark and SQL analysis of a simulated pilot."
       ]
     }
   ],
@@ -65,32 +82,32 @@ SITE.resume = {
       "title": "Google AI Professional Certificate",
       "issuer": "Google",
       "date": "Oct 2026",
-      "detail": "Generative AI, prompt engineering, AI-powered research, AI for data analysis, AI app building and deployment, responsible AI. Tools: Gemini, NotebookLM, Google AI Studio, Google Workspace AI.",
+      "detail": "8-course program: Generative AI, prompt engineering, AI research, AI for data analysis, AI app building, responsible AI. Tools: Gemini, NotebookLM, Google AI Studio.",
       "bullets": []
     },
     {
-      "title": "AI Generalist, AI Career Accelerator Program (Certificate of Mastery)",
+      "title": "AI Career Accelerator Program: AI Generalist (Certificate of Mastery)",
       "issuer": "be10x",
-      "date": "Aug 2026",
-      "detail": "AI fundamentals and ecosystem, AI product building, AI in data analytics, AI agents and autonomous systems, AI branding and leadership.",
+      "date": "Feb – Aug 2026",
+      "detail": "AI product building, AI in data analytics (Excel, Power BI), AI agents, workflow automation (Make, n8n), AI storytelling; plus Project Management with AI (Nov 2026: Agile, Scrum, Kanban, Jira) and Introduction to AI in Healthcare (Dec 2026).",
       "bullets": []
     },
     {
       "title": "Vista Equity Partners AI in Action Job Simulation",
-      "issuer": "Forage (Job Simulation)",
+      "issuer": "Forage",
       "date": "Feb 2026",
       "detail": "",
       "bullets": [
-        "Applied a four-part prompt framework (Ask, Context, Examples, Desired Output) to turn customer NPS feedback into executive-ready insights, improving AI output clarity and relevance by more than 50% through iterative refinement.",
-        "Designed and tested GenAI workflows for news aggregation, data reconciliation and qualitative insight summarization in ChatGPT and Microsoft Copilot, with guardrails for accuracy and reliability."
+        "Used a four-part prompt framework (Ask, Context, Examples, Desired Output) to turn customer NPS feedback into executive-ready insights, improving AI output clarity and relevance by more than 50% through iterative refinement.",
+        "Designed and tested GenAI workflows for news aggregation, data reconciliation and insight summarization in ChatGPT and Microsoft Copilot, with checks for accuracy and reliability."
       ]
     }
   ],
   "education": [
-    { "degree": "MBA, Data Science and Business Analytics", "school": "Dr. DY Patil University (Online), Navi Mumbai, Maharashtra", "date": "2026 – 2028 (expected)" },
-    { "degree": "B.Sc., Microbiology", "school": "Dhote Bandhu Science College, Gondia, Maharashtra", "date": "2024" }
+    { "degree": "MBA, Data Science and Business Analytics (weekend, online)", "school": "Dr. DY Patil University (Online), Navi Mumbai, Maharashtra", "date": "Aug 2026 – Expected 2028" },
+    { "degree": "B.Sc., Microbiology (First Class)", "school": "Dhote Bandhu Science College, Gondia, Maharashtra", "date": "2024" }
   ],
-  "languages": ["English", "Hindi", "Marathi", "Gujarati", "Tamil", "Telugu", "Kannada"],
+  "languages": ["English", "Hindi", "Marathi", "Gujarati", "Telugu (beginner)", "Kannada (beginner)"],
   "files": {
     "pdf": "assets/Salil_Gokhale_AI_Generalist_Resume.pdf",
     "docx": "assets/Salil_Gokhale_AI_Generalist_Resume.docx"

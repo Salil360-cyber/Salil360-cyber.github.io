@@ -27,11 +27,11 @@ SITE.projects = [
     slug: "corporate-data-analyzer",
     name: "AI-Powered Corporate Data Analyzer",
     status: "Completed",
-    tagline: "No-code desktop data analysis app · personal project",
+    tagline: "No-code desktop data analysis app · guided course project",
     problem: "Non-technical users need to analyze data and create charts without writing code.",
     solution: "Built a no-code desktop app in Python that analyzes data, creates charts and exports to Excel, CSV and PNG, using prompt engineering and AI-assisted coding.",
     ai: ["AI-assisted development (prompt engineering)"],
-    role: "Built the application end to end through prompt engineering and AI-assisted coding",
+    role: "Built as a guided course project: followed the course steps, using prompt engineering and AI-assisted coding to build and test the app",
     outcome: "Packaged as a standalone executable, with export to Excel, CSV and PNG.",
     evidence: [
       "Desktop interface in Tkinter; data handling in Pandas; charts in Matplotlib",
@@ -66,7 +66,7 @@ SITE.projects = [
       "TypeScript check passes with 0 errors and the production build succeeds"
     ],
     tools: ["React", "TypeScript", "Tailwind CSS", "Vite", "Node.js / Express", "Gemini API", "PapaParse", "SheetJS", "Google Cloud Run"],
-    links: { github: null, demo: null, caseStudy: "case-sbma" }, // demo: add the final SBMA Command Zone URL once it is set
+    links: { github: "https://github.com/Salil360-cyber/SBMA-COMMAND-ZONE", demo: null, caseStudy: "case-sbma" }, // demo: add the final SBMA Command Zone URL once it is set
     screenshots: [
       {
         src: "assets/sbma-command-center.jpg",
@@ -157,7 +157,7 @@ SITE.projects = [
       "A test runner inside each module: all 285 checks across Phases 2–12 pass when re-run from the source code (the app's own tests, not an independent certification)"
     ],
     tools: ["React", "TypeScript", "Vite", "Tailwind CSS", "PDF.js", "Tesseract.js", "Gemini (optional)"],
-    links: { github: null, demo: null, caseStudy: "case-finpilot" },
+    links: { github: "https://github.com/Salil360-cyber/FinPilot-AI-Financial-Intelligence", demo: null, caseStudy: "case-finpilot" },
     thumb: { src: "assets/finpilot/bank-reconciliation.jpg" },
     screenshots: [
       {
@@ -208,6 +208,72 @@ SITE.projects = [
         width: 1600, height: 717,
         alt: "AirOps Documentation and Reports screen showing an operational summary report labelled Portfolio Demo, Synthetic Sample Data.",
         caption: "Reports · generated from the current data"
+      }
+    ],
+    topics: ["business", "tools", "genai"]
+  },
+  {
+    slug: "firstflight",
+    name: "FirstFlight — AI Boarding Assistant for First-Time Flyers",
+    status: "In development",
+    date: "2026",
+    tagline: "BA + AI case study · simulated 8-week pilot · English, Hindi, Arabic",
+    featuredSummary: "An AI assistant that guides first-time flyers through check-in, baggage and boarding in three languages, and hands anything it cannot answer to a human agent.",
+    problem: "In public airline survey data (129,880 responses, from my Cabin Pressure project), first-time flyers were about half as satisfied as returning passengers (24.0% vs 50.6%), and online boarding was the biggest single driver of satisfaction.",
+    solution: "Designing an AI boarding assistant for a fictional airline: a policy handbook it must follow, as-is and to-be process maps, user stories, a prompt library, a 54-question benchmark for four AI tools, and SQL analysis of a simulated pilot. The assistant itself is built in Google AI Studio next.",
+    ai: ["Google AI Studio (assistant, next step)", "Benchmark of Gemini, ChatGPT, Copilot and NotebookLM on 54 policy questions", "Prompt library with guardrails (no personal data, hand off when unsure)"],
+    role: "Business analyst and builder: defined the problem from my own survey analysis, mapped the process, wrote the requirements and prompts, and analysed the pilot data in SQL",
+    outcome: "In progress. Ready: handbook, process maps, user stories, prompt library, benchmark questions and SQL results. Not built yet: the assistant, the Power Automate hand-off, the Power BI dashboard, benchmark scores and user testing. All pilot data is simulated.",
+    evidence: [
+      "Simulated pilot (27,600 chats after cleaning): 63.0% resolved by the assistant; Arabic chats improved from 47.7% to 64.5% after a v1.1 fix",
+      "Human QA on 1,044 reviewed answers: 84.7% → 89.3% correct, 4 unsafe answers flagged",
+      "Key lesson: about 36 agent hours a week were saved in the data, against 266 from a simple estimate, because many people who chat would never have called"
+    ],
+    tools: ["Google AI Studio", "Gemini", "PostgreSQL", "draw.io", "Power Automate", "Power BI", "Excel"],
+    links: { github: "https://github.com/Salil360-cyber/Firstflight-Ai-Boarding-Assistant", demo: null },
+    thumb: { src: "assets/firstflight/to-be-process-map.jpg" },
+    screenshots: [
+      {
+        src: "assets/firstflight/to-be-process-map.jpg",
+        width: 1600, height: 622,
+        alt: "To-be process map: the passenger asks in English, Hindi or Arabic; the FirstFlight assistant checks for personal data, booking-specific questions and handbook coverage, answers from the handbook or hands off to a human agent; a QA reviewer checks a 6% sample weekly.",
+        caption: "To-be process · AI assistant with human hand-off"
+      },
+      {
+        src: "assets/firstflight/resolved-by-language.jpg",
+        width: 1275, height: 632,
+        alt: "Bar chart of chats resolved by the assistant by language in the simulated pilot.",
+        caption: "Resolved by language · simulated pilot data"
+      }
+    ],
+    topics: ["business", "genai", "research"]
+  },
+  {
+    slug: "payroll-salary-slip-automation",
+    name: "Payroll Reporting & Salary Slip Automation — Excel + VBA + GenAI",
+    status: "Completed",
+    date: "2026",
+    tagline: "Course project · 300 salary slips as PDFs in one click · synthetic data",
+    featuredSummary: "An Excel workbook that cleans messy HR data, calculates every salary and creates 300 salary slips as PDFs with one click, using a VBA macro written with AI help.",
+    problem: "HR data arrives messy from several systems, and someone copies figures by hand into 300 salary slips every month.",
+    solution: "Cleaned the data with Excel formulas, linked employees, departments and grades with INDEX-MATCH, calculated pay in one table, built a dashboard and PivotTable, and used Generative AI to write and debug a VBA macro that saves one PDF slip per employee.",
+    ai: ["Generative AI to draft and debug the VBA macro and complex formulas", "Every AI-written formula and the macro output checked by hand against the data"],
+    role: "Built the workbook as a course assignment: data cleaning, formulas, dashboard and testing the AI-written macro",
+    outcome: "320 raw rows cleaned to 300 employees, 12 types of data issues fixed and logged, monthly net payroll ₹1,28,16,618, and built-in checks that slip net pay matches the payroll table. Course project with synthetic data (fictional company).",
+    evidence: [
+      "12 data issues fixed with formulas (TRIM, PROPER, SUBSTITUTE, VALUE, DATE, COUNTIF), each logged with a live row count",
+      "VBA macro loops through every Employee ID, recalculates the slip and saves it as a PDF, then reports how many slips it made",
+      "Checks: department headcount total equals employee count; each slip's net pay equals the table's net pay"
+    ],
+    tools: ["Excel", "VBA", "INDEX-MATCH", "PivotTables", "ChatGPT / Gemini"],
+    links: { github: "https://github.com/Salil360-cyber/payroll-salary-slip-automation-excel-vba", demo: null },
+    thumb: { src: "assets/payroll/sample-slip.jpg" },
+    screenshots: [
+      {
+        src: "assets/payroll/sample-slip.jpg",
+        width: 830, height: 600,
+        alt: "Sample salary slip for a fictional company, November 2026: earnings, deductions and net pay of 117,976 rupees for employee EMP1001.",
+        caption: "One of 300 slips generated by the macro · fictional company"
       }
     ],
     topics: ["business", "tools", "genai"]
