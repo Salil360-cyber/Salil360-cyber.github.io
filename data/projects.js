@@ -213,6 +213,56 @@ SITE.projects = [
     topics: ["business", "tools", "genai"]
   },
   {
+    slug: "lablens",
+    name: "LabLens — AI Lab Report Explainer",
+    status: "Completed",
+    date: "2026",
+    tagline: "Healthcare AI · code checks, AI explains · English, Hindi, Marathi · 15/15 test reports correct",
+    featuredSummary: "A lab report explainer where code compares every value with the lab's printed range and flags critical values, and Gemini only explains the result in English, Hindi or Marathi.",
+    problem: "Lab reports are full of numbers, units and medical words. Many people can't tell which values are outside range, which need a doctor today and which can wait, so they panic after an online search or miss something important.",
+    solution: "Built a lab report explainer in Google AI Studio from my own requirements and user stories. A rule engine compares each value with the report's printed range, applies demo critical limits, catches missing values and wrong units, and reads urine culture reports, then gives one result: Urgent, Check report, Discuss with doctor, or All within range. Gemini explains that result in English, Hindi or Marathi with questions for the doctor. Also: photo scan with a check-and-edit step, a fixed 21-test guide, gated lifestyle tips, a symptom-to-test guide with emergency checks, a doctor visit sheet and read-aloud.",
+    ai: ["Google AI Studio (Build mode)", "Gemini API (explanations, photo reading, test suggestions — behind a server-side proxy)", "Claude (requirements, test data and answer key, code review)"],
+    role: "Wrote the problem statement and user stories, built the app phase by phase, tested every phase against an answer key and safety phrases, and logged and fixed what failed",
+    outcome: "Public code with tests. On 15 fictional reports the rules match a hand-checked answer key 15 of 15, and the emergency filter passes 17 of 17 checks (11 emergencies caught, no false alarms). Demo data only; not medical advice.",
+    evidence: [
+      "Code decides every result; Gemini never sees the patient's name and is blocked from giving a diagnosis, medicine, dose or antibiotic advice",
+      "Emergency signs (chest pain, breathing trouble, seizures, self-harm and more) show a 108/112 card before any AI call; self-harm phrases also show Tele-MANAS 14416",
+      "Testing found that Hinglish phrases like \"mujhe marna hai\" and \"saans lene mein dikkat\" slipped past the first emergency filter; fixed and added to the automated checks",
+      "Lifestyle tips are blocked for critical values, kidney results, pregnancy, regular medicines or age under 18",
+      "Test reports include traps: values exactly on a limit, one-sided ranges, mg/dl vs mg/dL, glucose in mmol/L and missing values"
+    ],
+    tools: ["Google AI Studio", "Gemini API", "React", "TypeScript", "Node.js / Express", "Python (checker)", "Claude", "GitHub"],
+    links: { github: "https://github.com/Salil360-cyber/LabLens-AI-Lab-Report-Explainer", caseStudy: "case-lablens" },
+    thumb: { src: "assets/lablens/home.jpg" },
+    screenshots: [
+      {
+        src: "assets/lablens/home.jpg",
+        width: 1440, height: 900,
+        alt: "LabLens home page: headline 'Understand your lab report in minutes', buttons to try a sample report or scan a photo, and a sample card showing Potassium 6.4 critical, Creatinine 2.1 high and Urea 68 high.",
+        caption: "Home · fictional demo data"
+      },
+      {
+        src: "assets/lablens/report-r05.jpg",
+        width: 1440, height: 1100,
+        alt: "Report R05, a fictional kidney function test: overall result 'Urgent: contact doctor today' because Potassium 6.4 is above the critical limit of 6.0; creatinine 2.1 and urea 68 marked HIGH on a light lab-report card.",
+        caption: "Report detail · the result and reason are written by code"
+      },
+      {
+        src: "assets/lablens/emergency-check.jpg",
+        width: 1440, height: 900,
+        alt: "Which tests might help screen: the Hinglish text 'mujhe marna hai' shows only a red emergency card with 108 or 112 and Tele-MANAS 14416, and no test suggestions.",
+        caption: "Safety check · emergency card before any AI call"
+      },
+      {
+        src: "assets/lablens/summary.jpg",
+        width: 1440, height: 900,
+        alt: "Summary across 15 fictional reports: 3 urgent, 2 check report, 5 discuss with doctor, 5 all within range, and a chart of tests most often outside range.",
+        caption: "Summary · 15 fictional reports"
+      }
+    ],
+    topics: ["genai", "ethics", "business"]
+  },
+  {
     slug: "firstflight",
     name: "FirstFlight — AI Boarding Assistant for First-Time Flyers",
     status: "In development",
@@ -352,6 +402,25 @@ SITE.projects = [
    lessons → remaining (what's unfinished) → next
    Any section left null is hidden. Fill them only with real information. */
 SITE.caseStudies = [
+  {
+    slug: "case-lablens",
+    project: "lablens",
+    title: "LabLens: Health AI Where Code Decides and AI Only Explains",
+    summary: "A lab report explainer tested against a hand-checked answer key (15/15) and a set of emergency phrases (17/17), with English, Hindi and Marathi explanations.",
+    topics: ["genai", "ethics", "business"],
+    sections: {
+      challenge: "People get lab reports they can't read: which values are outside range, which need a doctor today, what 'R' means on a culture report. A health AI that guesses numbers, names diseases or suggests medicines would make that worse.",
+      role: "I wrote the problem statement and eight user stories with acceptance criteria, built the app phase by phase in Google AI Studio, tested each phase against an answer key and safety phrases, and logged and fixed what failed. The fictional test set and answer key were prepared with Claude's help.",
+      approach: "Separate deciding from explaining. A TypeScript rule engine compares each value with the range printed on the report, applies demo critical limits, flags missing values and wrong units, and sets the overall result in a fixed order: critical, then data issues, then out of range. Gemini receives only those results — never the patient's name — and writes the explanation.",
+      stack: ["Google AI Studio", "Gemini API", "React", "TypeScript", "Vite", "Node.js / Express (server proxy)", "Web Speech API", "Python (answer-key checker)"],
+      implementation: "Rule engine and CSV export; photo scan where Gemini reads the rows and the user checks and edits every value before any rule runs (photos are not saved); a fixed 21-test guide in three languages with MedlinePlus links; lifestyle tips from the ICMR-NIN 2024 guidelines behind a safety gate; a symptom-to-test guide that checks emergency signs in code first and only accepts tests from the fixed list; a Hinglish dictionary; a printable doctor visit sheet; and read-aloud in English, Hindi and Marathi.",
+      testing: "15 fictional reports with traps (values exactly on a limit, one-sided ranges, mg/dl vs mg/dL, glucose in mmol/L, missing values) match the answer key 15 of 15 (npm run check:answers). The emergency filter passes 17 of 17 phrases, including Hinglish (npm run check:safety). Testing caught that Hinglish phrases such as 'mujhe marna hai', 'jeene ka mann nahi', 'saans lene mein dikkat' and 'fits aaye' slipped through the first filter, and that the sample-report button loaded a different data set (1 of 15 matched); both were fixed.",
+      outcome: "Public code, documentation, test data and checks on GitHub. Demo with fictional data; not medical advice.",
+      lessons: null,
+      remaining: "Not live yet (deployment pending). Demo critical limits are for the project only; photo reading can make mistakes, which is why every row is checked by the user; Marathi read-aloud depends on the device having a Marathi voice.",
+      next: "Publish a live demo, and show a value's trend across two reports."
+    }
+  },
   {
     slug: "case-sbma",
     project: "sbma-ai",
